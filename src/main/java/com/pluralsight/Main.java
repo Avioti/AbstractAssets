@@ -24,6 +24,7 @@ public class Main {
         models.add(new House("Beach house", "last week", 250000, "beach ave", 4, 2000, 5000));
         models.add(new Vehicle("Toms truck", "tuesday", 5000, 53, 3, "Tesla"));
         models.add(new Vehicle("My car", "today", 50000, 120000, 2, "Honda"));
+        models.add(new Vehicle("A car", "thursday", 4500, 120000, 4, "Toyota"));
 
 
         //Example 1
